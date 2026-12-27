@@ -1,4 +1,4 @@
-# Partner-induced awe qualitative coding with local LLMs
+# Qualitative coding with local LLMs, applied to partner-induced awe
 
 Reproducible qualitative coding workflow using local large language models for open-text descriptions of awe-inspiring romantic-partner qualities.
 
